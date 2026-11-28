@@ -218,6 +218,8 @@ let g:ctrlp_cmd = 'CtrlP'
 
 " - Setting for Yggdroot/indentLine --------------------------------------------------------------------------
 let g:indentLine_color_term = 234
+" Keep Markdown markup (e.g. code fences) visible: indentLine forces conceallevel=2
+let g:indentLine_fileTypeExclude = ['leaderf', 'markdown']
 " let g:indentLine_char_list = ['┊']
 
 " - Settings of clip board -----------------------------------------------------------------------------------
