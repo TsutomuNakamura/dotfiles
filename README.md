@@ -39,22 +39,22 @@ This dotfiles tested on distribution and OS like below.
 
 | Distribution or OS | Condition |
 | ------------------ | --------- |
-| Arch               |✔️         |
-| Ubuntu             |✔️         |
-| Fedora             |✔️         |
-| MacOS              |✔️         |
-| Debian             |✔️         |
-| CentOS             |✔️         |
+| Arch               |✅         |
+| Ubuntu             |✅         |
+| Fedora             |✅         |
+| MacOS              |✅         |
+| Debian             |✅         |
+| CentOS             |✅         |
 
 ## Recommended terminal emulators
 This dotfiles tested on some emulators like below.
 
 | application        | OS    | Condition |
 | ------------------ | ----- | --------- |
-| Gnome terminal     | Linux | ✔️        |
-| Konsole            | Linux | ✔️        |
-| Terminal (Mac)     | Mac   | ✔️        |
-| iTerm (Mac)        | Mac   | ✔️        |
+| Gnome terminal     | Linux |✅         |
+| Konsole            | Linux |✅         |
+| Terminal (Mac)     | Mac   |✅         |
+| iTerm (Mac)        | Mac   |✅         |
 
 # Applications and feathres
 This dotfiles equipments some useful features.
@@ -65,12 +65,12 @@ But some of distributions like CentOS, Debian are not prepared yet.
 
 | Distribution or OS | Condition | Remarks            |
 | ------------------ | --------- | ------------------ |
-| Arch               |✔️         |Compatible!         |
-| Ubuntu             |✔️         |Compatible!         |
-| Fedora             |✔️         |Compatible!         |
-| Debian             |✖️         |Not Compatible yet. |
-| CentOS             |✖️         |Not Compatible yet. |
-| MacOS              |✔️         |Compatible!         |
+| Arch               |✅         |Compatible!         |
+| Ubuntu             |✅         |Compatible!         |
+| Fedora             |✅         |Compatible!         |
+| Debian             |❌         |Not Compatible yet. |
+| CentOS             |❌         |Not Compatible yet. |
+| MacOS              |✅         |Compatible!         |
 
 ### [NERDTree](https://github.com/scrooloose/nerdtree)
 Run vim and press "tr", then NERDTree will open.
@@ -86,18 +86,18 @@ Terminal multiplexer tmux makes you easy to control multi terminal.
 
 tmuxline makes your tmux interface cool and icons provides you useful informations.
 
-| icon        | description |
-| ------------------ | ----- |
-| ![Lose shape](https://github.com/TsutomuNakamura/dotfiles/wiki/img/dotfiles_tmuxline_icon00.png) | Hostname |
-| ![Lose shape](https://github.com/TsutomuNakamura/dotfiles/wiki/img/dotfiles_tmuxline_icon01.png) | User name |
-| ![Lose shape](https://github.com/TsutomuNakamura/dotfiles/wiki/img/dotfiles_tmuxline_icon02.png) | Load average |
+| icon                                                                                             | description     |
+| ------------------------------------------------------------------------------------------------ | --------------- |
+| ![Lose shape](https://github.com/TsutomuNakamura/dotfiles/wiki/img/dotfiles_tmuxline_icon00.png) | Hostname        |
+| ![Lose shape](https://github.com/TsutomuNakamura/dotfiles/wiki/img/dotfiles_tmuxline_icon01.png) | User name       |
+| ![Lose shape](https://github.com/TsutomuNakamura/dotfiles/wiki/img/dotfiles_tmuxline_icon02.png) | Load average    |
 | ![Lose shape](https://github.com/TsutomuNakamura/dotfiles/wiki/img/dotfiles_tmuxline_icon03.png) | Git branch name |
 | ![Lose shape](https://github.com/TsutomuNakamura/dotfiles/wiki/img/dotfiles_tmuxline_icon04.png) | Index moditifed |
-| ![Lose shape](https://github.com/TsutomuNakamura/dotfiles/wiki/img/dotfiles_tmuxline_icon05.png) | Updated files |
-| ![Lose shape](https://github.com/TsutomuNakamura/dotfiles/wiki/img/dotfiles_tmuxline_icon06.png) | Deleted files |
-| ![Lose shape](https://github.com/TsutomuNakamura/dotfiles/wiki/img/dotfiles_tmuxline_icon07.png) | Merge conflict |
+| ![Lose shape](https://github.com/TsutomuNakamura/dotfiles/wiki/img/dotfiles_tmuxline_icon05.png) | Updated files   |
+| ![Lose shape](https://github.com/TsutomuNakamura/dotfiles/wiki/img/dotfiles_tmuxline_icon06.png) | Deleted files   |
+| ![Lose shape](https://github.com/TsutomuNakamura/dotfiles/wiki/img/dotfiles_tmuxline_icon07.png) | Merge conflict  |
 | ![Lose shape](https://github.com/TsutomuNakamura/dotfiles/wiki/img/dotfiles_tmuxline_icon08.png) | Untracked files |
-| ![Lose shape](https://github.com/TsutomuNakamura/dotfiles/wiki/img/dotfiles_tmuxline_icon09.png) | Ignored files |
+| ![Lose shape](https://github.com/TsutomuNakamura/dotfiles/wiki/img/dotfiles_tmuxline_icon09.png) | Ignored files   |
 
 # Local test
 For developers, the install script in this repository could test with on docker container. Run the commands like below then the test cases will be started.
