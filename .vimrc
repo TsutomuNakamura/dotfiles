@@ -424,7 +424,9 @@ endfunction
 
 " Set a function GuiTabLabel() in the variable 'guitablabel'.
 " '%N' express a sequence number of its tab.
-set guitablabel=%N:\ %{GuiTabLabel()}
+if has("gui_running")
+  set guitablabel=%N:\ %{GuiTabLabel()}
+endif
 
 if !filereadable(expand("~/.vimrc_do_not_use_ambiwidth")) && filereadable(expand("~/.vim/myconf/ambiwidth.conf")) && !filereadable("/.dockerenv") && !has("macunix")
   source ~/.vim/myconf/ambiwidth.conf
